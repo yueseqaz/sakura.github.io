@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-08T01:55:43+00:00",
+  "syncedAt": "2026-12-08T18:13:06+00:00",
   "profile": {
     "login": "yueseqaz",
     "name": "Sakura",
@@ -26,7 +26,7 @@
       ],
       "stars": 2,
       "language": "Swift",
-      "updatedAt": "2026-11-27T09:15:40Z",
+      "updatedAt": "2026-12-08T02:56:11Z",
       "badge": ""
     },
     {
@@ -66,24 +66,6 @@
       "badge": ""
     },
     {
-      "name": "SakuraTranslator",
-      "repo": "SakuraTranslator",
-      "repository": "https://github.com/yueseqaz/SakuraTranslator",
-      "website": "",
-      "category": "mac",
-      "icon": "translate",
-      "description": "菜单栏里的 AI 翻译助手。支持 DeepSeek、MiMo、GLM，也可以接入自定义 API。",
-      "tags": [
-        "Swift",
-        "AI",
-        "翻译"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-09-19T14:50:02Z",
-      "badge": ""
-    },
-    {
       "name": "MultiOut",
       "repo": "MultiOut",
       "repository": "https://github.com/yueseqaz/MultiOut",
@@ -116,7 +98,7 @@
       ],
       "stars": 0,
       "language": "Swift",
-      "updatedAt": "2026-10-30T16:11:29Z",
+      "updatedAt": "2026-12-08T12:37:38Z",
       "badge": ""
     },
     {
@@ -228,24 +210,6 @@
       "badge": ""
     },
     {
-      "name": "Sakura Code",
-      "repo": "Sakura-Code",
-      "repository": "https://github.com/yueseqaz/Sakura-Code",
-      "website": "",
-      "category": "dev",
-      "icon": "code",
-      "description": "围绕 AI 编程与 MCP 接入展开的开发工具，支持配置不同模型服务。",
-      "tags": [
-        "TypeScript",
-        "AI",
-        "MCP"
-      ],
-      "stars": 1,
-      "language": "TypeScript",
-      "updatedAt": "2026-06-11T08:24:08Z",
-      "badge": ""
-    },
-    {
       "name": "X-agentStudy",
       "repo": "X-agentStudy",
       "repository": "https://github.com/yueseqaz/X-agentStudy",
@@ -280,72 +244,6 @@
       "badge": ""
     },
     {
-      "name": "SakuraVeil",
-      "repo": "SakuraVeil",
-      "repository": "https://github.com/yueseqaz/SakuraVeil",
-      "website": "",
-      "category": "mac",
-      "icon": "code",
-      "description": "macOS 菜单栏防休眠工具：一键保持清醒跑通宵，可选隐私幕布护屏 · Stay-awake-first menu bar tool with an optional privacy curtain",
-      "tags": [
-        "Swift"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-11-04T17:12:40Z",
-      "badge": ""
-    },
-    {
-      "name": "sakura-switch",
-      "repo": "sakura-switch",
-      "repository": "https://github.com/yueseqaz/sakura-switch",
-      "website": "",
-      "category": "mac",
-      "icon": "code",
-      "description": "Sakura Switch — an open-source macOS window switcher, Alt-Tab replacement",
-      "tags": [
-        "Swift"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-11-02T14:05:33Z",
-      "badge": ""
-    },
-    {
-      "name": "sakura-notes",
-      "repo": "sakura-notes",
-      "repository": "https://github.com/yueseqaz/sakura-notes",
-      "website": "",
-      "category": "mac",
-      "icon": "code",
-      "description": "A native macOS Markdown notebook with local-first storage, powerful full-text search, linked notes, and an optional AI writing assistant.",
-      "tags": [
-        "Swift",
-        "knowledge-base",
-        "macos"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-10-30T00:59:03Z",
-      "badge": ""
-    },
-    {
-      "name": "bastion-pilot",
-      "repo": "bastion-pilot",
-      "repository": "https://github.com/yueseqaz/bastion-pilot",
-      "website": "",
-      "category": "dev",
-      "icon": "code",
-      "description": "Bring AI agents (Claude Code, Codex, any OpenAI-compatible provider) to bastion-host web terminals — browser extension + local MCP bridge. 把 AI Agent 带进堡垒机 Web 终端。",
-      "tags": [
-        "TypeScript"
-      ],
-      "stars": 1,
-      "language": "TypeScript",
-      "updatedAt": "2026-10-29T17:08:00Z",
-      "badge": ""
-    },
-    {
       "name": "sakura-player",
       "repo": "sakura-player",
       "repository": "https://github.com/yueseqaz/sakura-player",
@@ -359,22 +257,6 @@
       "stars": 0,
       "language": "Swift",
       "updatedAt": "2026-10-28T16:20:14Z",
-      "badge": ""
-    },
-    {
-      "name": "Sakuraviewer",
-      "repo": "Sakuraviewer",
-      "repository": "https://github.com/yueseqaz/Sakuraviewer",
-      "website": "",
-      "category": "mac",
-      "icon": "code",
-      "description": "🌸 Sakura-Viewer — 原生 macOS 统一文件查看器（图片/视频/音频/PDF/代码/文本/Markdown），纯 SwiftUI + 零第三方依赖，无需 Xcode GUI 命令行构建",
-      "tags": [
-        "Swift"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-10-28T14:00:54Z",
       "badge": ""
     },
     {
