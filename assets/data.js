@@ -1,6 +1,6 @@
 window.PORTFOLIO_DATA = {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-16T23:59:38+00:00",
+  "syncedAt": "2026-12-17T05:45:12+00:00",
   "profile": {
     "login": "yueseqaz",
     "name": "Sakura",
@@ -26,7 +26,7 @@ window.PORTFOLIO_DATA = {
       ],
       "stars": 2,
       "language": "Swift",
-      "updatedAt": "2026-12-15T17:06:13Z",
+      "updatedAt": "2026-12-17T01:26:17Z",
       "badge": ""
     },
     {
@@ -117,24 +117,6 @@ window.PORTFOLIO_DATA = {
       "stars": 0,
       "language": "Swift",
       "updatedAt": "2026-08-05T15:27:07Z",
-      "badge": ""
-    },
-    {
-      "name": "SakuraAppEraser",
-      "repo": "SakuraAppEraser",
-      "repository": "https://github.com/yueseqaz/SakuraAppEraser",
-      "website": "",
-      "category": "mac",
-      "icon": "eraser",
-      "description": "为 macOS 应用做一次彻底清理。卸载应用，也处理留下的相关文件。",
-      "tags": [
-        "Swift",
-        "macOS",
-        "卸载工具"
-      ],
-      "stars": 0,
-      "language": "Swift",
-      "updatedAt": "2026-06-14T08:00:57Z",
       "badge": ""
     },
     {
