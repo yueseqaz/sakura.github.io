@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-23T13:39:30+00:00",
+  "syncedAt": "2026-12-23T22:52:20+00:00",
   "profile": {
     "login": "yueseqaz",
     "name": "Sakura",
@@ -223,6 +223,22 @@
       "stars": 0,
       "language": "JavaScript",
       "updatedAt": "2026-04-12T05:32:18Z",
+      "badge": ""
+    },
+    {
+      "name": "gopreview",
+      "repo": "gopreview",
+      "repository": "https://github.com/yueseqaz/gopreview",
+      "website": "",
+      "category": "lab",
+      "icon": "code",
+      "description": "Browser-based file preview for Office, PDF, OFD and archives — Go SDK and Spring Boot integration",
+      "tags": [
+        "JavaScript"
+      ],
+      "stars": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T16:11:23Z",
       "badge": ""
     },
     {
