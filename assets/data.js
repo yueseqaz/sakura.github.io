@@ -1,6 +1,6 @@
 window.PORTFOLIO_DATA = {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-27T22:10:55+00:00",
+  "syncedAt": "2026-12-28T06:14:59+00:00",
   "profile": {
     "login": "yueseqaz",
     "name": "Sakura",
@@ -232,13 +232,13 @@ window.PORTFOLIO_DATA = {
       "website": "",
       "category": "lab",
       "icon": "code",
-      "description": "Browser-based file preview for Office, PDF, OFD and archives — Go SDK and Spring Boot integration",
+      "description": "Embeddable Go file preview in the browser: DOCX DOCM DOTX DOTM DOC DOT ODT RTF; XLSX XLSM XLTX XLTM XLS XLT ODS CSV TSV; PPTX PPTM PPSX POTX PPT PPS POT ODP; WPS ET DPS (best effort); PDF OFD; ZIP JAR RAR 7Z TAR GZ TGZ BZ2 XZ; PNG JPG JPEG GIF WEBP BMP SVG ICO AVIF; MP3 WAV OGG M4A AAC FLAC MP4 WEBM MOV (browser-dependent); plain text <2 MiB.",
       "tags": [
         "JavaScript"
       ],
       "stars": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-23T16:11:23Z",
+      "updatedAt": "2026-12-28T05:39:11Z",
       "badge": ""
     },
     {
